@@ -12,10 +12,8 @@
 
 Data Analyst with an Electronics background, skilled in **SQL, Microsoft Excel, Power BI and Python**. I have hands-on experience in data cleaning, transformation, exploratory data analysis and interactive dashboard development. I'm passionate about turning raw data into insights that support business decisions.
 
-```sql
-SELECT name, role, location
-FROM   analysts
-WHERE  name = 'Devadathan T P';
+```
+
 
 -- Devadathan T P | Data Analyst | Kozhikode, Kerala
 ```
@@ -94,7 +92,7 @@ WHERE  name = 'Devadathan T P';
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=2F81F7&center=true&vCenter=true&width=600&lines=Turning+Data+into+Insights%2C+and+Insights+into+Decisions+%F0%9F%9A%80" alt="Turning Data into Insights, and Insights into Decisions"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=2F81F7&center=true&vCenter=true&width=600&lines=Turning+Data+into+Insights%2C+and+Insights+into+Decisions+%F0%9F%9A%80" alt="   Turning Data into Insights, and Insights into Decisions"/>
 </p>
 
 <p align="center">
